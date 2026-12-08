@@ -27,4 +27,5 @@ generated
 *.sln
 *.sw?
 .env
+*.db
 /src/generated/prisma
